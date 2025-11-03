@@ -1,0 +1,1477 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="⚜️ ZERO ONE ⚜️" group-title="TR ✨ ULUSAL",⚜️ ZERO ONE ⚜️
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=551808&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 4K UHD 2160P" group-title="TR ✨ ULUSAL",TRT 4K UHD 2160P
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=2&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺TRT 4K FHD" group-title="TR ✨ ULUSAL",↺TRT 4K FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=3&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺TRT 1 FHD" group-title="TR ✨ ULUSAL",↺TRT 1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=4&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺TRT 2 FHD" group-title="TR ✨ ULUSAL",↺TRT 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=6&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺TV 8 FHD" group-title="TR ✨ ULUSAL",↺TV 8 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=18&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺ATV FHD" group-title="TR ✨ ULUSAL",↺ATV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=8&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺STAR TV FHD" group-title="TR ✨ ULUSAL",↺STAR TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=10&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺SHOW TV FHD" group-title="TR ✨ ULUSAL",↺SHOW TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=12&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺KANAL D FHD" group-title="TR ✨ ULUSAL",↺KANAL D FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=14&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺NOW TV FHD" group-title="TR ✨ ULUSAL",↺NOW TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=16&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺BEYAZ TV FHD" group-title="TR ✨ ULUSAL",↺BEYAZ TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=22&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺TV 8.5 FHD" group-title="TR ✨ ULUSAL",↺TV 8.5 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=20&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺KANAL 7 FHD" group-title="TR ✨ ULUSAL",↺KANAL 7 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=24&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺TEVE 2 FHD" group-title="TR ✨ ULUSAL",↺TEVE 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=27&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺360 TV FHD" group-title="TR ✨ ULUSAL",↺360 TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=31&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺A2 FHD" group-title="TR ✨ ULUSAL",↺A2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=29&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺TV 4 FHD" group-title="TR ✨ ULUSAL",↺TV 4 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=33&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺KANAL 7 AVRUPA FHD" group-title="TR ✨ ULUSAL",↺KANAL 7 AVRUPA FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=26&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺TRT AVAZ FHD" group-title="TR ✨ ULUSAL",↺TRT AVAZ FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=37&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺SHOW MAX FHD" group-title="TR ✨ ULUSAL",↺SHOW MAX FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=39&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="↺SHOW TURK FHD" group-title="TR ✨ ULUSAL",↺SHOW TURK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=40&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Bİ KANAL" group-title="TR ✨ ULUSAL",Bİ KANAL
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=849853&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 1 HD" group-title="TR ✨ ULUSAL",TRT 1 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=5&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 2 HD" group-title="TR ✨ ULUSAL",TRT 2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=7&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8 HD" group-title="TR ✨ ULUSAL",TV 8 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=19&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ATV HD" group-title="TR ✨ ULUSAL",ATV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=9&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="STAR TV HD" group-title="TR ✨ ULUSAL",STAR TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=11&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SHOW TV HD" group-title="TR ✨ ULUSAL",SHOW TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=13&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL D HD" group-title="TR ✨ ULUSAL",KANAL D HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=15&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NOW TV HD" group-title="TR ✨ ULUSAL",NOW TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=17&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEYAZ TV HD" group-title="TR ✨ ULUSAL",BEYAZ TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=23&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8.5 HD" group-title="TR ✨ ULUSAL",TV 8.5 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=21&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL 7 HD" group-title="TR ✨ ULUSAL",KANAL 7 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=25&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TEVE 2 HD" group-title="TR ✨ ULUSAL",TEVE 2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=28&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="360 TV HD" group-title="TR ✨ ULUSAL",360 TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=32&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A2 HD" group-title="TR ✨ ULUSAL",A2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=30&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 4 HD" group-title="TR ✨ ULUSAL",TV 4 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=34&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ATV AVRUPA" group-title="TR ✨ ULUSAL",ATV AVRUPA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=41&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EURO STAR" group-title="TR ✨ ULUSAL",EURO STAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=42&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EURO D" group-title="TR ✨ ULUSAL",EURO D
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=43&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8 INT" group-title="TR ✨ ULUSAL",TV 8 INT
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=44&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII TV" group-title="TR ✨ ULUSAL",TABII TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=813532&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT TURK" group-title="TR ✨ ULUSAL",TRT TURK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=45&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVI TURK" group-title="TR ✨ ULUSAL",TIVI TURK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=47&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT AVAZ HD" group-title="TR ✨ ULUSAL",TRT AVAZ HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=38&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT EBA" group-title="TR ✨ ULUSAL",TRT EBA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=56&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KIBRIS TV" group-title="TR ✨ ULUSAL",KIBRIS TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=49&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KIBRIS ADA TV" group-title="TR ✨ ULUSAL",KIBRIS ADA TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=50&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KIBRIS KANAL T" group-title="TR ✨ ULUSAL",KIBRIS KANAL T
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=51&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KIBRIS GENC TV" group-title="TR ✨ ULUSAL",KIBRIS GENC TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=52&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KIBRIS TV 2020" group-title="TR ✨ ULUSAL",KIBRIS TV 2020
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=54&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 1 HEVC" group-title="TR ✨ HEVC ⁕ RAW",TRT 1 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=103&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ATV HEVC" group-title="TR ✨ HEVC ⁕ RAW",ATV HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=104&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="STAR TV HEVC" group-title="TR ✨ HEVC ⁕ RAW",STAR TV HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=105&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SHOW TV HEVC" group-title="TR ✨ HEVC ⁕ RAW",SHOW TV HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=106&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL D HEVC" group-title="TR ✨ HEVC ⁕ RAW",KANAL D HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=107&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8 HEVC" group-title="TR ✨ HEVC ⁕ RAW",TV 8 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=108&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NOW TV HEVC" group-title="TR ✨ HEVC ⁕ RAW",NOW TV HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=109&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEYAZ TV HEVC" group-title="TR ✨ HEVC ⁕ RAW",BEYAZ TV HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=110&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL 7 HEVC" group-title="TR ✨ HEVC ⁕ RAW",KANAL 7 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=111&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TEVE 2 HEVC" group-title="TR ✨ HEVC ⁕ RAW",TEVE 2 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=112&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8.5 HEVC" group-title="TR ✨ HEVC ⁕ RAW",TV 8.5 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=113&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A2 HEVC" group-title="TR ✨ HEVC ⁕ RAW",A2 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=114&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT HABER HEVC" group-title="TR ✨ HEVC ⁕ RAW",TRT HABER HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=116&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HALK TV HEVC" group-title="TR ✨ HEVC ⁕ RAW",HALK TV HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=117&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NTV HEVC" group-title="TR ✨ HEVC ⁕ RAW",NTV HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=118&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A HABER HEVC" group-title="TR ✨ HEVC ⁕ RAW",A HABER HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=119&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CNN TURK HEVC" group-title="TR ✨ HEVC ⁕ RAW",CNN TURK HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=120&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="360 TV HEVC" group-title="TR ✨ HEVC ⁕ RAW",360 TV HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=121&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HABERTURK HEVC" group-title="TR ✨ HEVC ⁕ RAW",HABERTURK HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=122&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BLOOMBERG HT HEVC" group-title="TR ✨ HEVC ⁕ RAW",BLOOMBERG HT HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=123&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT TURK HEVC" group-title="TR ✨ HEVC ⁕ RAW",TRT TURK HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=115&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 100 HEVC" group-title="TR ✨ HEVC ⁕ RAW",TV 100 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=124&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 1 RAW" group-title="TR ✨ HEVC ⁕ RAW",TRT 1 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=132&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ATV RAW" group-title="TR ✨ HEVC ⁕ RAW",ATV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=133&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="STAR TV  RAW" group-title="TR ✨ HEVC ⁕ RAW",STAR TV  RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=134&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SHOW TV RAW" group-title="TR ✨ HEVC ⁕ RAW",SHOW TV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=135&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL D RAW" group-title="TR ✨ HEVC ⁕ RAW",KANAL D RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=136&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8 RAW" group-title="TR ✨ HEVC ⁕ RAW",TV 8 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=138&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NOW TV RAW" group-title="TR ✨ HEVC ⁕ RAW",NOW TV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=137&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEYAZ TV RAW" group-title="TR ✨ HEVC ⁕ RAW",BEYAZ TV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=139&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL 7 RAW" group-title="TR ✨ HEVC ⁕ RAW",KANAL 7 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=141&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TEVE 2 RAW" group-title="TR ✨ HEVC ⁕ RAW",TEVE 2 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=142&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8.5 RAW" group-title="TR ✨ HEVC ⁕ RAW",TV 8.5 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=140&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A2 RAW" group-title="TR ✨ HEVC ⁕ RAW",A2 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=143&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT HABER RAW" group-title="TR ✨ HEVC ⁕ RAW",TRT HABER RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=147&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HALK TV RAW" group-title="TR ✨ HEVC ⁕ RAW",HALK TV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=148&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NTV RAW" group-title="TR ✨ HEVC ⁕ RAW",NTV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=155&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A HABER RAW" group-title="TR ✨ HEVC ⁕ RAW",A HABER RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=144&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CNN TURK RAW" group-title="TR ✨ HEVC ⁕ RAW",CNN TURK RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=153&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="360 TV RAW" group-title="TR ✨ HEVC ⁕ RAW",360 TV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=145&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HABERTURK RAW" group-title="TR ✨ HEVC ⁕ RAW",HABERTURK RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=152&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HABER GLOBAL RAW" group-title="TR ✨ HEVC ⁕ RAW",HABER GLOBAL RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=151&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BLOOMBERG HT RAW" group-title="TR ✨ HEVC ⁕ RAW",BLOOMBERG HT RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=154&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT TURK RAW" group-title="TR ✨ HEVC ⁕ RAW",TRT TURK RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=146&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 100 RAW" group-title="TR ✨ HEVC ⁕ RAW",TV 100 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=149&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="FLASH HABER TV RAW" group-title="TR ✨ HEVC ⁕ RAW",FLASH HABER TV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=150&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ULUSAL KANAL RAW" group-title="TR ✨ HEVC ⁕ RAW",ULUSAL KANAL RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=156&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ULKE TV RAW" group-title="TR ✨ HEVC ⁕ RAW",ULKE TV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=157&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="24 TV RAW" group-title="TR ✨ HEVC ⁕ RAW",24 TV RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=158&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 4K UHD 2160P" group-title="TR ✨ QHD 2K",TRT 4K UHD 2160P
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=90&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 1 4K" group-title="TR ✨ QHD 2K",TRT 1 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=59&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ATV 4K" group-title="TR ✨ QHD 2K",ATV 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=60&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="STAR TV 4K" group-title="TR ✨ QHD 2K",STAR TV 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=61&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SHOW TV 4K" group-title="TR ✨ QHD 2K",SHOW TV 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=62&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL D 4K" group-title="TR ✨ QHD 2K",KANAL D 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=63&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NOW TV 4K" group-title="TR ✨ QHD 2K",NOW TV 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=64&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8 4K" group-title="TR ✨ QHD 2K",TV 8 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=65&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8.5 4K" group-title="TR ✨ QHD 2K",TV 8.5 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=66&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEYAZ TV 4K" group-title="TR ✨ QHD 2K",BEYAZ TV 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=67&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL 7 4K" group-title="TR ✨ QHD 2K",KANAL 7 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=68&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 360 4K" group-title="TR ✨ QHD 2K",TV 360 4K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=70&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 1 2K" group-title="TR ✨ QHD 2K",TRT 1 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845818&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ATV 2K" group-title="TR ✨ QHD 2K",ATV 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845819&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SHOW TV 2K" group-title="TR ✨ QHD 2K",SHOW TV 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845821&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL D 2K" group-title="TR ✨ QHD 2K",KANAL D 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845822&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NOW TV 2K" group-title="TR ✨ QHD 2K",NOW TV 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845823&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8 2K" group-title="TR ✨ QHD 2K",TV 8 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845824&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 8.5 2K" group-title="TR ✨ QHD 2K",TV 8.5 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845825&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEYAZ TV 2K" group-title="TR ✨ QHD 2K",BEYAZ TV 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845826&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL 7 2K" group-title="TR ✨ QHD 2K",KANAL 7 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845827&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 360 2K" group-title="TR ✨ QHD 2K",TV 360 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845828&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="STAR TV 2K" group-title="TR ✨ QHD 2K",STAR TV 2K
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845820&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT HABER FHD" group-title="TR ✨ HABER",TRT HABER FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831399&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A HABER FHD" group-title="TR ✨ HABER",A HABER FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831397&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CNN TURK FHD" group-title="TR ✨ HABER",CNN TURK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831395&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HALK TV FHD" group-title="TR ✨ HABER",HALK TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831393&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HABERTURK FHD" group-title="TR ✨ HABER",HABERTURK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831391&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HABER GLOBAL FHD" group-title="TR ✨ HABER",HABER GLOBAL FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831389&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NTV FHD" group-title="TR ✨ HABER",NTV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831385&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 100 FHD" group-title="TR ✨ HABER",TV 100 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831383&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EKOL TV FHD" group-title="TR ✨ HABER",EKOL TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831381&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="AKIT TV FHD" group-title="TR ✨ HABER",AKIT TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831379&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="24 TV FHD" group-title="TR ✨ HABER",24 TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831377&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TELE 1 FHD" group-title="TR ✨ HABER",TELE 1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831375&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TURKHABER FHD" group-title="TR ✨ HABER",TURKHABER FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=835105&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KRT TV FHD" group-title="TR ✨ HABER",KRT TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831373&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SOZCU TV FHD" group-title="TR ✨ HABER",SOZCU TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831371&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ULKE TV FHD" group-title="TR ✨ HABER",ULKE TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831369&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="FLASH HABER FHD" group-title="TR ✨ HABER",FLASH HABER FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831367&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BLOOMBERG HT FHD" group-title="TR ✨ HABER",BLOOMBERG HT FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831365&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="LIDER HABER FHD" group-title="TR ✨ HABER",LIDER HABER FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831363&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BENGU TURK FHD" group-title="TR ✨ HABER",BENGU TURK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831361&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EKOTURK FHD" group-title="TR ✨ HABER",EKOTURK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831359&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TVNET FHD" group-title="TR ✨ HABER",TVNET FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831355&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CNBC-E FHD" group-title="TR ✨ HABER",CNBC-E FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831387&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ULUSAL KANAL FHD" group-title="TR ✨ HABER",ULUSAL KANAL FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831357&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TGRT HABER FHD" group-title="TR ✨ HABER",TGRT HABER FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831353&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A PARA FHD" group-title="TR ✨ HABER",A PARA FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831351&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVI 6" group-title="TR ✨ HABER",TIVI 6
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831349&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ILKE TV" group-title="TR ✨ HABER",ILKE TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831348&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TYT TURK" group-title="TR ✨ HABER",TYT TURK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831347&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MK HABER" group-title="TR ✨ HABER",MK HABER
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=839417&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL B" group-title="TR ✨ HABER",KANAL B
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831346&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BRT 1" group-title="TR ✨ HABER",BRT 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831345&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BRT 2" group-title="TR ✨ HABER",BRT 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831344&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CAN TV" group-title="TR ✨ HABER",CAN TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831343&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EGEMAX TV" group-title="TR ✨ HABER",EGEMAX TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831342&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TGRT EU" group-title="TR ✨ HABER",TGRT EU
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831341&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT WORLD" group-title="TR ✨ HABER",TRT WORLD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831340&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRABZON HABER 61" group-title="TR ✨ HABER",TRABZON HABER 61
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=835192&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A NEWS" group-title="TR ✨ HABER",A NEWS
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831400&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT HABER HD" group-title="TR ✨ HABER",TRT HABER HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831398&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A HABER HD" group-title="TR ✨ HABER",A HABER HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831396&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CNN TURK HD" group-title="TR ✨ HABER",CNN TURK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831394&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HALK TV HD" group-title="TR ✨ HABER",HALK TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831392&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HABERTURK HD" group-title="TR ✨ HABER",HABERTURK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831390&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HABER GLOBAL HD" group-title="TR ✨ HABER",HABER GLOBAL HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831388&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NTV HD" group-title="TR ✨ HABER",NTV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831384&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 100 HD" group-title="TR ✨ HABER",TV 100 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831382&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EKOL TV HD" group-title="TR ✨ HABER",EKOL TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831380&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="AKIT TV HD" group-title="TR ✨ HABER",AKIT TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831378&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="24 TV HD" group-title="TR ✨ HABER",24 TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831376&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TELE 1 HD" group-title="TR ✨ HABER",TELE 1 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831374&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TURKHABER HD" group-title="TR ✨ HABER",TURKHABER HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=835104&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KRT TV HD" group-title="TR ✨ HABER",KRT TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831372&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SOZCU TV HD" group-title="TR ✨ HABER",SOZCU TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831370&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ULKE TV HD" group-title="TR ✨ HABER",ULKE TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831368&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="FLASH HABER HD" group-title="TR ✨ HABER",FLASH HABER HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831366&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BLOOMBERG HT HD" group-title="TR ✨ HABER",BLOOMBERG HT HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831364&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="LIDER HABER HD" group-title="TR ✨ HABER",LIDER HABER HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831362&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BENGU TURK HD" group-title="TR ✨ HABER",BENGU TURK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831360&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EKOTURK HD" group-title="TR ✨ HABER",EKOTURK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831358&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TVNET HD" group-title="TR ✨ HABER",TVNET HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831354&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CNBC-E HD" group-title="TR ✨ HABER",CNBC-E HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831386&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ULUSAL KANAL HD" group-title="TR ✨ HABER",ULUSAL KANAL HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831356&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TGRT HABER HD" group-title="TR ✨ HABER",TGRT HABER HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831352&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A PARA HD" group-title="TR ✨ HABER",A PARA HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=831350&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT BELGESEL FHD" group-title="TR ✨ BELGESEL",TRT BELGESEL FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834949&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT BELGESEL HD" group-title="TR ✨ BELGESEL",TRT BELGESEL HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834948&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NAT GEO WILD FHD" group-title="TR ✨ BELGESEL",NAT GEO WILD FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834947&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NAT GEO WILD HD" group-title="TR ✨ BELGESEL",NAT GEO WILD HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834946&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL GEOGRAPHIC FHD" group-title="TR ✨ BELGESEL",NATIONAL GEOGRAPHIC FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834945&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL GEOGRAPHIC HD" group-title="TR ✨ BELGESEL",NATIONAL GEOGRAPHIC HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834944&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY FHD" group-title="TR ✨ BELGESEL",DISCOVERY FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834943&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY HD" group-title="TR ✨ BELGESEL",DISCOVERY HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834942&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY ID FHD" group-title="TR ✨ BELGESEL",DISCOVERY ID FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834941&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DISCOVERY ID HD" group-title="TR ✨ BELGESEL",DISCOVERY ID HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834940&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DMAX FHD" group-title="TR ✨ BELGESEL",DMAX FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834939&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DMAX HD" group-title="TR ✨ BELGESEL",DMAX HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834938&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATURE FHD" group-title="TR ✨ BELGESEL",LOVE NATURE FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834937&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="LOVE NATURE HD" group-title="TR ✨ BELGESEL",LOVE NATURE HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834936&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HISTORY FHD" group-title="TR ✨ BELGESEL",HISTORY FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834935&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HISTORY HD" group-title="TR ✨ BELGESEL",HISTORY HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834934&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TLC FHD" group-title="TR ✨ BELGESEL",TLC FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834933&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TLC HD" group-title="TR ✨ BELGESEL",TLC HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834932&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TARIH TV FHD" group-title="TR ✨ BELGESEL",TARIH TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834931&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TARIH TV HD" group-title="TR ✨ BELGESEL",TARIH TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834930&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BBC EARTH FHD" group-title="TR ✨ BELGESEL",BBC EARTH FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834929&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BBC EARTH HD" group-title="TR ✨ BELGESEL",BBC EARTH HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834928&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="VIASAT HISTORY FHD" group-title="TR ✨ BELGESEL",VIASAT HISTORY FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834927&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="VIASAT HISTORY HD" group-title="TR ✨ BELGESEL",VIASAT HISTORY HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834926&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="VIASAT EXPLORE FHD" group-title="TR ✨ BELGESEL",VIASAT EXPLORE FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834925&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="VIASAT EXPLORE HD" group-title="TR ✨ BELGESEL",VIASAT EXPLORE HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834924&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN IZ FHD" group-title="TR ✨ BELGESEL",BEIN IZ FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834923&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN IZ HD" group-title="TR ✨ BELGESEL",BEIN IZ HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834922&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN GURME FHD" group-title="TR ✨ BELGESEL",BEIN GURME FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834921&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN GURME HD" group-title="TR ✨ BELGESEL",BEIN GURME HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834920&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HABITAT TV FHD" group-title="TR ✨ BELGESEL",HABITAT TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834919&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HABITAT TV HD" group-title="TR ✨ BELGESEL",HABITAT TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834918&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TARIM TV FHD" group-title="TR ✨ BELGESEL",TARIM TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834917&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TARIM TV HD" group-title="TR ✨ BELGESEL",TARIM TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834916&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="YABAN TV HD" group-title="TR ✨ BELGESEL",YABAN TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834915&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="YABAN TV" group-title="TR ✨ BELGESEL",YABAN TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834914&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ÇİFTÇİ TV HD" group-title="TR ✨ BELGESEL",ÇİFTÇİ TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834913&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ÇİFTÇİ TV" group-title="TR ✨ BELGESEL",ÇİFTÇİ TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834912&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KÖY TV HD" group-title="TR ✨ BELGESEL",KÖY TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834911&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KÖY TV" group-title="TR ✨ BELGESEL",KÖY TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834910&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TGRT BELGESEL HD" group-title="TR ✨ BELGESEL",TGRT BELGESEL HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834909&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TGRT BELGESEL HD" group-title="TR ✨ BELGESEL",TGRT BELGESEL HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834908&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN H&amp;E HD" group-title="TR ✨ BELGESEL",BEIN H&amp;E HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=834907&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPECIALBOX | BELGESEL 7/24 1" group-title="TR ✨ BELGESEL",SPECIALBOX | BELGESEL 7/24 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554054&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPECIALBOX | BELGESEL 7/24 2" group-title="TR ✨ BELGESEL",SPECIALBOX | BELGESEL 7/24 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554053&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPECIALBOX | BELGESEL 7/24 3" group-title="TR ✨ BELGESEL",SPECIALBOX | BELGESEL 7/24 3
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554052&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPECIALBOX | BELGESEL 7/24 4" group-title="TR ✨ BELGESEL",SPECIALBOX | BELGESEL 7/24 4
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554051&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPECIALBOX | BELGESEL 7/24 5" group-title="TR ✨ BELGESEL",SPECIALBOX | BELGESEL 7/24 5
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554050&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPECIALBOX | BELGESEL 7/24 6" group-title="TR ✨ BELGESEL",SPECIALBOX | BELGESEL 7/24 6
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554049&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 1" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553536&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 2" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553535&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 3" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 3
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553534&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 4" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 4
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553533&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 5" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 5
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553532&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 6" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 6
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553531&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 7" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 7
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553530&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 8" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 8
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553529&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 9" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 9
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553528&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DOCU 24/7 BELGESEL 10" group-title="TR ✨ BELGESEL",DOCU 24/7 BELGESEL 10
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553527&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT ÇOCUK FHD" group-title="TR ✨ COCUK",TRT ÇOCUK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=278&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT ÇOCUK HD" group-title="TR ✨ COCUK",TRT ÇOCUK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=279&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT DİYANET ÇOCUK FHD" group-title="TR ✨ COCUK",TRT DİYANET ÇOCUK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=280&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT DİYANET ÇOCUK HD" group-title="TR ✨ COCUK",TRT DİYANET ÇOCUK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=281&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BABY TV FHD" group-title="TR ✨ COCUK",BABY TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=282&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BABY TV HD" group-title="TR ✨ COCUK",BABY TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=283&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DISNEY JR FHD" group-title="TR ✨ COCUK",DISNEY JR FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=284&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DISNEY JR HD" group-title="TR ✨ COCUK",DISNEY JR HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=285&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK SMART FHD" group-title="TR ✨ COCUK",COCUK SMART FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=286&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK SMART HD" group-title="TR ✨ COCUK",COCUK SMART HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=287&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CARTOONITO FHD" group-title="TR ✨ COCUK",CARTOONITO FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=828379&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CARTOONITO HD" group-title="TR ✨ COCUK",CARTOONITO HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=828380&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CARTOON NETWORK HD" group-title="TR ✨ COCUK",CARTOON NETWORK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=288&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CARTOON NETWORK" group-title="TR ✨ COCUK",CARTOON NETWORK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=289&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NICK JR HD" group-title="TR ✨ COCUK",NICK JR HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=290&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NICK JR" group-title="TR ✨ COCUK",NICK JR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=291&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NICKELODEON FHD" group-title="TR ✨ COCUK",NICKELODEON FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=292&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NICKELODEON HD" group-title="TR ✨ COCUK",NICKELODEON HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=293&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NICKTOONS" group-title="TR ✨ COCUK",NICKTOONS
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=294&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MINIKA GO HD" group-title="TR ✨ COCUK",MINIKA GO HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=295&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MINIKA GO" group-title="TR ✨ COCUK",MINIKA GO
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=296&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MINIKA COCUK HD" group-title="TR ✨ COCUK",MINIKA COCUK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=297&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MINIKA ÇOCUK" group-title="TR ✨ COCUK",MINIKA ÇOCUK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=298&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DA VINCI FHD" group-title="TR ✨ COCUK",DA VINCI FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845294&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DA VINCI HD" group-title="TR ✨ COCUK",DA VINCI HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=845295&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPACETOON TV FHD" group-title="TR ✨ COCUK",SPACETOON TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=835191&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SEVIMLI DOSTLAR" group-title="TR ✨ COCUK",SEVIMLI DOSTLAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=710479&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | ALVİNNNN" group-title="TR ✨ COCUK",COCUK 7/24 | ALVİNNNN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553930&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | ANGRY BIRDS TOONS" group-title="TR ✨ COCUK",COCUK 7/24 | ANGRY BIRDS TOONS
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553929&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | BOOBA" group-title="TR ✨ COCUK",COCUK 7/24 | BOOBA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553928&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | GABBYS" group-title="TR ✨ COCUK",COCUK 7/24 | GABBYS
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553927&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | JETGILLER" group-title="TR ✨ COCUK",COCUK 7/24 | JETGILLER
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553926&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | JURRASICWORLD" group-title="TR ✨ COCUK",COCUK 7/24 | JURRASICWORLD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553925&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | KELOGLAN" group-title="TR ✨ COCUK",COCUK 7/24 | KELOGLAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553924&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | KRAL SAKIR" group-title="TR ✨ COCUK",COCUK 7/24 | KRAL SAKIR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553923&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | KUKULI" group-title="TR ✨ COCUK",COCUK 7/24 | KUKULI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553922&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | MASA ILE KOCA AYI" group-title="TR ✨ COCUK",COCUK 7/24 | MASA ILE KOCA AYI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553921&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | PEPEE" group-title="TR ✨ COCUK",COCUK 7/24 | PEPEE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553920&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | RED KID" group-title="TR ✨ COCUK",COCUK 7/24 | RED KID
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553919&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | SCOOBY DOO" group-title="TR ✨ COCUK",COCUK 7/24 | SCOOBY DOO
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553918&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | TOM VE JERRY" group-title="TR ✨ COCUK",COCUK 7/24 | TOM VE JERRY
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553917&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 7/24 | ALVİNNNN" group-title="TR ✨ COCUK",COCUK 7/24 | ALVİNNNN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553916&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | ADALET BIRLIGI" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | ADALET BIRLIGI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553915&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | ALVIN VE SINCAPLAR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | ALVIN VE SINCAPLAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553914&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | ARABALAR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | ARABALAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553913&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | ASLAN KRAL" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | ASLAN KRAL
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553912&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | AYI KARDES" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | AYI KARDES
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553911&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | BARBIE" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | BARBIE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553910&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | BATMAN" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | BATMAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553909&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | BUZ DEVRI" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | BUZ DEVRI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553908&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | CESUR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | CESUR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553907&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | CILGIN DOSTLAR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | CILGIN DOSTLAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553906&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | CILGIN HIRSIZ" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | CILGIN HIRSIZ
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553905&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | DC" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | DC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553904&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | DENIZ CANAVARLARI" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | DENIZ CANAVARLARI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553903&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | EJDERHALAR KURTARMA EKIBI" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | EJDERHALAR KURTARMA EKIBI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553902&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | EVCIL HAYVANLAR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | EVCIL HAYVANLAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553901&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | FINDIK" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | FINDIK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553900&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | FORKY" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | FORKY
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553899&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | INANILMAZ AILE" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | INANILMAZ AILE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553898&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | KAHRAMAN" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | KAHRAMAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553897&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | KAPTAN" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | KAPTAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553896&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | KAR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | KAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553895&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | KOCA AYAK" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | KOCA AYAK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553894&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | KRAL SAKIR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | KRAL SAKIR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553893&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | KUNGFU PANDA" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | KUNGFU PANDA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553892&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | KUZULAR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | KUZULAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553891&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | LEGO" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | LEGO
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553890&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | MADAGASKAR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | MADAGASKAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553889&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | MONSTER" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | MONSTER
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553888&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | MORTAL KOMBAT" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | MORTAL KOMBAT
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553887&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | NESELI" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | NESELI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553886&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | ONE PIECE" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | ONE PIECE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553885&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | OTEL TRANSILVANYA" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | OTEL TRANSILVANYA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553884&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | OYUNCAK HIKAYESI" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | OYUNCAK HIKAYESI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553883&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | PATRON BEBEK" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | PATRON BEBEK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553882&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | POKEMON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | POKEMON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553881&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | RAFADAN TAYFA" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | RAFADAN TAYFA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553880&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | SEVIMLI CANAVARLAR" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | SEVIMLI CANAVARLAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553879&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | SHREK" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | SHREK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553878&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | SIRINLER" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | SIRINLER
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553876&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | SUNGERBOB" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | SUNGERBOB
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553875&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | SUPER" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | SUPER
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553874&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | TINKERBELL" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | TINKERBELL
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553873&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | TOM VE JERRY" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | TOM VE JERRY
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553872&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | TROLL" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | TROLL
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553871&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | 1. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | 1. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553870&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 |  2. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 |  2. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553869&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 |  3. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 |  3. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553868&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | 4. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | 4. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553867&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | 5. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | 5. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553866&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | 6. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | 6. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553865&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | 7. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | 7. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553864&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | 8. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | 8. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553863&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | 9. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | 9. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553862&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR COCUK ANİMASYON 7/24 | 10. SALON" group-title="TR ✨ COCUK",TR COCUK ANİMASYON 7/24 | 10. SALON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553861&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 TATLIS TV" group-title="TR ✨ COCUK",COCUK 24/7 TATLIS TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552924&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 HOT WHEELS" group-title="TR ✨ COCUK",COCUK 24/7 HOT WHEELS
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552923&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 1" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552922&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 2" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552921&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 3" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 3
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552920&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 4" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 4
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552919&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 5" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 5
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552918&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 6" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 6
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552917&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 7" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 7
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552916&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 8" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 8
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552915&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 9" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 9
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552914&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 COCUKBOX 10" group-title="TR ✨ COCUK",COCUK 24/7 COCUKBOX 10
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552913&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 KUKULI" group-title="TR ✨ COCUK",COCUK 24/7 KUKULI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552912&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 HAPSU" group-title="TR ✨ COCUK",COCUK 24/7 HAPSU
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552911&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 KRAL SAKIR" group-title="TR ✨ COCUK",COCUK 24/7 KRAL SAKIR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552910&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 RAFADAN TAYFA" group-title="TR ✨ COCUK",COCUK 24/7 RAFADAN TAYFA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552909&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 NILOYA" group-title="TR ✨ COCUK",COCUK 24/7 NILOYA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552908&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 ARI MAYA" group-title="TR ✨ COCUK",COCUK 24/7 ARI MAYA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552907&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 PEPEE" group-title="TR ✨ COCUK",COCUK 24/7 PEPEE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552906&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 EMIRAY" group-title="TR ✨ COCUK",COCUK 24/7 EMIRAY
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552905&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 SCOOBY DO" group-title="TR ✨ COCUK",COCUK 24/7 SCOOBY DO
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552904&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 SÜNGERBOB" group-title="TR ✨ COCUK",COCUK 24/7 SÜNGERBOB
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552903&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 POKEMON" group-title="TR ✨ COCUK",COCUK 24/7 POKEMON
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552902&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 MÜFETTIS GADGET" group-title="TR ✨ COCUK",COCUK 24/7 MÜFETTIS GADGET
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552901&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 KIPO AND THE AGE OF WONDERBEATS" group-title="TR ✨ COCUK",COCUK 24/7 KIPO AND THE AGE OF WONDERBEATS
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552900&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 VOLTRON 84" group-title="TR ✨ COCUK",COCUK 24/7 VOLTRON 84
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552899&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 HEIDI" group-title="TR ✨ COCUK",COCUK 24/7 HEIDI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552898&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 KELOGLAN" group-title="TR ✨ COCUK",COCUK 24/7 KELOGLAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552897&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 MASA ILE KOCA AYI" group-title="TR ✨ COCUK",COCUK 24/7 MASA ILE KOCA AYI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552896&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 SEKER HOCA" group-title="TR ✨ COCUK",COCUK 24/7 SEKER HOCA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552895&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 LUCKY LUKE [RED KID]" group-title="TR ✨ COCUK",COCUK 24/7 LUCKY LUKE [RED KID]
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552894&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 ZORRO EFSANESI" group-title="TR ✨ COCUK",COCUK 24/7 ZORRO EFSANESI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552893&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 RICHIE RICH" group-title="TR ✨ COCUK",COCUK 24/7 RICHIE RICH
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552892&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="COCUK 24/7 JETGILER" group-title="TR ✨ COCUK",COCUK 24/7 JETGILER
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552891&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: HEY KİDS  7/24" group-title="TR ✨ ZEROONE COCUK",TR: HEY KİDS  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800217&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: PİJAMASKELİLER 7/24" group-title="TR ✨ ZEROONE COCUK",TR: PİJAMASKELİLER 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800252&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ABBY HATCHER 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ABBY HATCHER 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800251&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ADVENTURE TIME  7/24" group-title="TR ✨ ZEROONE COCUK",TR: ADVENTURE TIME  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800250&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ANGRY BIRDS SUMMER MADNESS  7/24" group-title="TR ✨ ZEROONE COCUK",TR: ANGRY BIRDS SUMMER MADNESS  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800249&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ASLAN  7/24" group-title="TR ✨ ZEROONE COCUK",TR: ASLAN  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800248&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ASLANIN DENEY ODASI  7/24" group-title="TR ✨ ZEROONE COCUK",TR: ASLANIN DENEY ODASI  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800247&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: BARBİE DREAMHOUSE  7/24" group-title="TR ✨ ZEROONE COCUK",TR: BARBİE DREAMHOUSE  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800246&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: BUGS BUNNY  7/24" group-title="TR ✨ ZEROONE COCUK",TR: BUGS BUNNY  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800245&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: COK YASA KRAL JULİEN  7/24" group-title="TR ✨ ZEROONE COCUK",TR: COK YASA KRAL JULİEN  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800243&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: DANGER EGGS  7/24" group-title="TR ✨ ZEROONE COCUK",TR: DANGER EGGS  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800242&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ELİFİN DUSLERİ  7/24" group-title="TR ✨ ZEROONE COCUK",TR: ELİFİN DUSLERİ  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800241&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: EMİRAY  7/24" group-title="TR ✨ ZEROONE COCUK",TR: EMİRAY  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800240&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ERDEM  7/24" group-title="TR ✨ ZEROONE COCUK",TR: ERDEM  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800239&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: GO GO CARY CARSON  7/24" group-title="TR ✨ ZEROONE COCUK",TR: GO GO CARY CARSON  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800238&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: HİLDA  7/24" group-title="TR ✨ ZEROONE COCUK",TR: HİLDA  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800237&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: KAPTAN PENGU VE ARKADAŞLARI  7/24" group-title="TR ✨ ZEROONE COCUK",TR: KAPTAN PENGU VE ARKADAŞLARI  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800236&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: KARMAS WORLD  7/24" group-title="TR ✨ ZEROONE COCUK",TR: KARMAS WORLD  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800235&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: KEHRİBAR İLE BONCUK 7/24" group-title="TR ✨ ZEROONE COCUK",TR: KEHRİBAR İLE BONCUK 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800234&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: KIZ KULESİ MASALLARI 7/24" group-title="TR ✨ ZEROONE COCUK",TR: KIZ KULESİ MASALLARI 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800233&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: KONUSAN TOM  7/24" group-title="TR ✨ ZEROONE COCUK",TR: KONUSAN TOM  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800232&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: NİLOYA  7/24" group-title="TR ✨ ZEROONE COCUK",TR: NİLOYA  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800220&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR : KUKULİ  7/24" group-title="TR ✨ ZEROONE COCUK",TR : KUKULİ  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800231&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: KRAL ŞAKİR  7/24" group-title="TR ✨ ZEROONE COCUK",TR: KRAL ŞAKİR  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800218&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: MUPPET BABİES  7/24" group-title="TR ✨ ZEROONE COCUK",TR: MUPPET BABİES  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800230&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: NASREDDİN HOCA 7/24" group-title="TR ✨ ZEROONE COCUK",TR: NASREDDİN HOCA 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800229&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: PAW PATROL  7/24" group-title="TR ✨ ZEROONE COCUK",TR: PAW PATROL  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800228&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: PEPPA PİG  7/24" group-title="TR ✨ ZEROONE COCUK",TR: PEPPA PİG  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800227&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: PUFFİN ROCK  7/24" group-title="TR ✨ ZEROONE COCUK",TR: PUFFİN ROCK  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800225&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: RAFADAN TAYFA  7/24" group-title="TR ✨ ZEROONE COCUK",TR: RAFADAN TAYFA  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800224&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: WONDEROOS  7/24" group-title="TR ✨ ZEROONE COCUK",TR: WONDEROOS  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800223&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: SİRİNLER  7/24" group-title="TR ✨ ZEROONE COCUK",TR: SİRİNLER  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800222&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: PEPEE  7/24" group-title="TR ✨ ZEROONE COCUK",TR: PEPEE  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800221&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: LELİKO  7/24" group-title="TR ✨ ZEROONE COCUK",TR: LELİKO  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800219&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: CHİCAGO PARTY AUNT  7/24" group-title="TR ✨ ZEROONE COCUK",TR: CHİCAGO PARTY AUNT  7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=800244&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 1 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 1 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739690&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 2 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 2 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739691&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 3 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 3 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739692&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 4 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 4 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739693&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 5 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 5 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739694&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 6 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 6 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739695&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 7 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 7 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739696&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 8 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 8 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739697&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 9 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 9 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739698&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR: ÇOCUK FİLM 10 FHD 7/24" group-title="TR ✨ ZEROONE COCUK",TR: ÇOCUK FİLM 10 FHD 7/24
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=739699&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | COCUK SARKILARI" group-title="TR ✨ ZEROONE COCUK",MUZIK 7/24 | COCUK SARKILARI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553939&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | COCUKLARI ICIN DINLENDIRICI" group-title="TR ✨ ZEROONE COCUK",MUZIK 7/24 | COCUKLARI ICIN DINLENDIRICI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553950&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT MUZIK FHD" group-title="TR ✨  MUZIK",TRT MUZIK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836443&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT MUZIK HD" group-title="TR ✨  MUZIK",TRT MUZIK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836442&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KRAL POP FHD" group-title="TR ✨  MUZIK",KRAL POP FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836441&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KRAL POP HD" group-title="TR ✨  MUZIK",KRAL POP HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836440&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DREAM TURK FHD" group-title="TR ✨  MUZIK",DREAM TURK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836439&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DREAM TURK HD" group-title="TR ✨  MUZIK",DREAM TURK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836438&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DREAM TV FHD" group-title="TR ✨  MUZIK",DREAM TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836437&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DREAM TV HD" group-title="TR ✨  MUZIK",DREAM TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836436&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="POWERTURK FHD" group-title="TR ✨  MUZIK",POWERTURK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836435&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="POWERTURK HD" group-title="TR ✨  MUZIK",POWERTURK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836434&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="POWER TV FHD" group-title="TR ✨  MUZIK",POWER TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836433&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="POWER TV HD" group-title="TR ✨  MUZIK",POWER TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836432&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="POWER TURK AKUSTIK" group-title="TR ✨  MUZIK",POWER TURK AKUSTIK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836431&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="POWER TURK SLOW" group-title="TR ✨  MUZIK",POWER TURK SLOW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836430&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="POWER TURK TAPTAZE" group-title="TR ✨  MUZIK",POWER TURK TAPTAZE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836429&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NR1 TURK FHD" group-title="TR ✨  MUZIK",NR1 TURK FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836428&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NR1 TURK HD" group-title="TR ✨  MUZIK",NR1 TURK HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836427&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NR1 FHD" group-title="TR ✨  MUZIK",NR1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836426&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NR1 HD" group-title="TR ✨  MUZIK",NR1 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836425&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EKIN TURK TV" group-title="TR ✨  MUZIK",EKIN TURK TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836424&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="YILDIZ EN TV" group-title="TR ✨  MUZIK",YILDIZ EN TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=836423&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK  7/24 | TURKCE POP 1" group-title="TR ✨  MUZIK",MUZIK  7/24 | TURKCE POP 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554047&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK  7/24 | TURKCE POP 2" group-title="TR ✨  MUZIK",MUZIK  7/24 | TURKCE POP 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554046&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | IBRAHIM TATLISES" group-title="TR ✨  MUZIK",MUZIK 7/24 | IBRAHIM TATLISES
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554037&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | MUSLUM GURSES" group-title="TR ✨  MUZIK",MUZIK 7/24 | MUSLUM GURSES
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554036&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | SEZEN AKSU" group-title="TR ✨  MUZIK",MUZIK 7/24 | SEZEN AKSU
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554035&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | YILDIZ TILBE" group-title="TR ✨  MUZIK",MUZIK 7/24 | YILDIZ TILBE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554034&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | EMIRCAN IGREK" group-title="TR ✨  MUZIK",MUZIK 7/24 | EMIRCAN IGREK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554033&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | RELAX CHİLL HOUSE MUSİC" group-title="TR ✨  MUZIK",MUZIK 7/24 | RELAX CHİLL HOUSE MUSİC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554032&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | UMIT BESEN" group-title="TR ✨  MUZIK",MUZIK 7/24 | UMIT BESEN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554031&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | BLOK 13" group-title="TR ✨  MUZIK",MUZIK 7/24 | BLOK 13
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554030&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | EZEL" group-title="TR ✨  MUZIK",MUZIK 7/24 | EZEL
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554029&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | CAKAL" group-title="TR ✨  MUZIK",MUZIK 7/24 | CAKAL
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554028&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | GUNES" group-title="TR ✨  MUZIK",MUZIK 7/24 | GUNES
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554027&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | UZI" group-title="TR ✨  MUZIK",MUZIK 7/24 | UZI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554026&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NESET ERTAS" group-title="TR ✨  MUZIK",MUZIK 7/24 | NESET ERTAS
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554025&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | SERTAB ERENER" group-title="TR ✨  MUZIK",MUZIK 7/24 | SERTAB ERENER
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554024&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | DEDUBLUMAN" group-title="TR ✨  MUZIK",MUZIK 7/24 | DEDUBLUMAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554023&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | SEMICENK" group-title="TR ✨  MUZIK",MUZIK 7/24 | SEMICENK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554022&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | TURKCE RAP 1" group-title="TR ✨  MUZIK",MUZIK 7/24 | TURKCE RAP 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554021&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | TURKCE RAP 2" group-title="TR ✨  MUZIK",MUZIK 7/24 | TURKCE RAP 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554020&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KARISIK ROCK" group-title="TR ✨  MUZIK",MUZIK 7/24 | KARISIK ROCK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554016&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | DAMAR SARKILAR" group-title="TR ✨  MUZIK",MUZIK 7/24 | DAMAR SARKILAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554015&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | MEYHANE SARKILARI" group-title="TR ✨  MUZIK",MUZIK 7/24 | MEYHANE SARKILARI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554014&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | ERKIN KORAY" group-title="TR ✨  MUZIK",MUZIK 7/24 | ERKIN KORAY
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554012&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | TEOMAN" group-title="TR ✨  MUZIK",MUZIK 7/24 | TEOMAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554011&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | MOTIVE" group-title="TR ✨  MUZIK",MUZIK 7/24 | MOTIVE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554010&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | SOFAR SOUND 1" group-title="TR ✨  MUZIK",MUZIK 7/24 | SOFAR SOUND 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554008&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | ANADOLU ROCK" group-title="TR ✨  MUZIK",MUZIK 7/24 | ANADOLU ROCK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554004&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | HUZUNLU AKUSTIK" group-title="TR ✨  MUZIK",MUZIK 7/24 | HUZUNLU AKUSTIK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554003&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NOSTALJİ 45LİK" group-title="TR ✨  MUZIK",MUZIK 7/24 | NOSTALJİ 45LİK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554002&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | CEM ADRIAN" group-title="TR ✨  MUZIK",MUZIK 7/24 | CEM ADRIAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554001&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | ARABESK KRALI" group-title="TR ✨  MUZIK",MUZIK 7/24 | ARABESK KRALI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=554000&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | BARIS MANCO" group-title="TR ✨  MUZIK",MUZIK 7/24 | BARIS MANCO
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553999&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KORAY AVCİ" group-title="TR ✨  MUZIK",MUZIK 7/24 | KORAY AVCİ
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553998&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | PIANO" group-title="TR ✨  MUZIK",MUZIK 7/24 | PIANO
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553997&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | IBRAHIM TATLISES EN SEVILEN" group-title="TR ✨  MUZIK",MUZIK 7/24 | IBRAHIM TATLISES EN SEVILEN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553996&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | FASIL RUHU" group-title="TR ✨  MUZIK",MUZIK 7/24 | FASIL RUHU
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553995&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | RAINY JAZZY" group-title="TR ✨  MUZIK",MUZIK 7/24 | RAINY JAZZY
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553994&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | TURKCE REMIX" group-title="TR ✨  MUZIK",MUZIK 7/24 | TURKCE REMIX
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553993&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | BLUES" group-title="TR ✨  MUZIK",MUZIK 7/24 | BLUES
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553992&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | SAKINLESTIRICI" group-title="TR ✨  MUZIK",MUZIK 7/24 | SAKINLESTIRICI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553991&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KARISIK RAP" group-title="TR ✨  MUZIK",MUZIK 7/24 | KARISIK RAP
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553990&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | AHMET ASLAN" group-title="TR ✨  MUZIK",MUZIK 7/24 | AHMET ASLAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553989&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | JAZZ BALTICA" group-title="TR ✨  MUZIK",MUZIK 7/24 | JAZZ BALTICA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553988&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | ROCK MUZIK" group-title="TR ✨  MUZIK",MUZIK 7/24 | ROCK MUZIK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553987&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | CEZA" group-title="TR ✨  MUZIK",MUZIK 7/24 | CEZA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553986&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | DEEP FEELING" group-title="TR ✨  MUZIK",MUZIK 7/24 | DEEP FEELING
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553985&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | HIRAI ZERDUS" group-title="TR ✨  MUZIK",MUZIK 7/24 | HIRAI ZERDUS
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553984&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | METALLICA" group-title="TR ✨  MUZIK",MUZIK 7/24 | METALLICA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553983&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | CEM KARACA" group-title="TR ✨  MUZIK",MUZIK 7/24 | CEM KARACA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553982&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | YABANCI RAP" group-title="TR ✨  MUZIK",MUZIK 7/24 | YABANCI RAP
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553981&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | YABANCI KARISIK" group-title="TR ✨  MUZIK",MUZIK 7/24 | YABANCI KARISIK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553980&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | SHAKIRA" group-title="TR ✨  MUZIK",MUZIK 7/24 | SHAKIRA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553979&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | BEYONCE" group-title="TR ✨  MUZIK",MUZIK 7/24 | BEYONCE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553978&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | ADELE" group-title="TR ✨  MUZIK",MUZIK 7/24 | ADELE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553976&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KANUN GITAR" group-title="TR ✨  MUZIK",MUZIK 7/24 | KANUN GITAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553975&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | YABANCI MİX" group-title="TR ✨  MUZIK",MUZIK 7/24 | YABANCI MİX
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553974&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NOSTALJİ UNUTULMAYAN" group-title="TR ✨  MUZIK",MUZIK 7/24 | NOSTALJİ UNUTULMAYAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553973&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NOSTALJİ UNUTULMAYAN 2" group-title="TR ✨  MUZIK",MUZIK 7/24 | NOSTALJİ UNUTULMAYAN 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553972&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NOSTALJİ UNUTULMAYAN 3" group-title="TR ✨  MUZIK",MUZIK 7/24 | NOSTALJİ UNUTULMAYAN 3
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553971&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NOSTALJİ 1990LAR" group-title="TR ✨  MUZIK",MUZIK 7/24 | NOSTALJİ 1990LAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553970&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NOSTALJİ 1980LAR TURK SANAT MUZIGI" group-title="TR ✨  MUZIK",MUZIK 7/24 | NOSTALJİ 1980LAR TURK SANAT MUZIGI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553966&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | MEYHANE SARKILARI 5" group-title="TR ✨  MUZIK",MUZIK 7/24 | MEYHANE SARKILARI 5
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553965&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | MEYHANE SARKILARI 6" group-title="TR ✨  MUZIK",MUZIK 7/24 | MEYHANE SARKILARI 6
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553964&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | MEYHANE SARKILARI 4" group-title="TR ✨  MUZIK",MUZIK 7/24 | MEYHANE SARKILARI 4
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553963&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NOSTALJI EGLENCELI PARCALAR" group-title="TR ✨  MUZIK",MUZIK 7/24 | NOSTALJI EGLENCELI PARCALAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553962&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NOSTALJİ EGLENCELİ 45LİK PARCALAR" group-title="TR ✨  MUZIK",MUZIK 7/24 | NOSTALJİ EGLENCELİ 45LİK PARCALAR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553961&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | NOSTALJİ PARCALAR 1" group-title="TR ✨  MUZIK",MUZIK 7/24 | NOSTALJİ PARCALAR 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553960&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | GECMISTEN BUGUNE 1" group-title="TR ✨  MUZIK",MUZIK 7/24 | GECMISTEN BUGUNE 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553955&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | GECMISTEN BUGUNE 2" group-title="TR ✨  MUZIK",MUZIK 7/24 | GECMISTEN BUGUNE 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553954&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | GECMISTEN BUGUNE 3" group-title="TR ✨  MUZIK",MUZIK 7/24 | GECMISTEN BUGUNE 3
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553953&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | GECMISTEN BUGUNE 4" group-title="TR ✨  MUZIK",MUZIK 7/24 | GECMISTEN BUGUNE 4
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553952&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | GECMISTEN BUGUNE 5" group-title="TR ✨  MUZIK",MUZIK 7/24 | GECMISTEN BUGUNE 5
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553951&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KENAN DOGULU" group-title="TR ✨  MUZIK",MUZIK 7/24 | KENAN DOGULU
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553949&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | SERDAR ORTAC" group-title="TR ✨  MUZIK",MUZIK 7/24 | SERDAR ORTAC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553948&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | EYLEM AKTAS" group-title="TR ✨  MUZIK",MUZIK 7/24 | EYLEM AKTAS
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553947&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | HANDE YENER" group-title="TR ✨  MUZIK",MUZIK 7/24 | HANDE YENER
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553946&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | ASKIN NUR YENGI" group-title="TR ✨  MUZIK",MUZIK 7/24 | ASKIN NUR YENGI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553945&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | EMRE AYDIN" group-title="TR ✨  MUZIK",MUZIK 7/24 | EMRE AYDIN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553944&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | IREM DERICI" group-title="TR ✨  MUZIK",MUZIK 7/24 | IREM DERICI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553943&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | AHMET KAYA" group-title="TR ✨  MUZIK",MUZIK 7/24 | AHMET KAYA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553942&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | AJDA PEKKAN" group-title="TR ✨  MUZIK",MUZIK 7/24 | AJDA PEKKAN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553941&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | SEBNEM FERAH" group-title="TR ✨  MUZIK",MUZIK 7/24 | SEBNEM FERAH
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553940&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | DINLENDIRICI MUZIK" group-title="TR ✨  MUZIK",MUZIK 7/24 | DINLENDIRICI MUZIK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553938&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | ROMANTIK PIANO  MUZIK" group-title="TR ✨  MUZIK",MUZIK 7/24 | ROMANTIK PIANO  MUZIK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553937&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KARISIK MUZIK 1" group-title="TR ✨  MUZIK",MUZIK 7/24 | KARISIK MUZIK 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553936&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KARISIK MUZIK 2" group-title="TR ✨  MUZIK",MUZIK 7/24 | KARISIK MUZIK 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553935&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KARISIK MUZIK 3" group-title="TR ✨  MUZIK",MUZIK 7/24 | KARISIK MUZIK 3
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553934&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KARISIK MUZIK 4" group-title="TR ✨  MUZIK",MUZIK 7/24 | KARISIK MUZIK 4
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553933&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 7/24 | KARISIK MUZIK 5" group-title="TR ✨  MUZIK",MUZIK 7/24 | KARISIK MUZIK 5
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=553932&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 KIVIRCIK ALI" group-title="TR ✨  MUZIK",MUZIK 24/7 KIVIRCIK ALI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552950&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 RAP.HOUSE.POP" group-title="TR ✨  MUZIK",MUZIK 24/7 RAP.HOUSE.POP
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552949&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 TURKISH POP" group-title="TR ✨  MUZIK",MUZIK 24/7 TURKISH POP
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552948&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 TURKISH POP 2" group-title="TR ✨  MUZIK",MUZIK 24/7 TURKISH POP 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552947&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 POP REMIX" group-title="TR ✨  MUZIK",MUZIK 24/7 POP REMIX
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552944&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 METRO CANLI" group-title="TR ✨  MUZIK",MUZIK 24/7 METRO CANLI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552941&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 BEST CANLI" group-title="TR ✨  MUZIK",MUZIK 24/7 BEST CANLI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552940&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 BABA [ARABESK FANTAZI SARKILAR] CANLI" group-title="TR ✨  MUZIK",MUZIK 24/7 BABA [ARABESK FANTAZI SARKILAR] CANLI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552938&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 ANGARA CANLI" group-title="TR ✨  MUZIK",MUZIK 24/7 ANGARA CANLI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552934&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 KARADENIZ CANLI" group-title="TR ✨  MUZIK",MUZIK 24/7 KARADENIZ CANLI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552931&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 GOKKUSAGIM CANLI" group-title="TR ✨  MUZIK",MUZIK 24/7 GOKKUSAGIM CANLI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552930&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 ASK-FM CANLI" group-title="TR ✨  MUZIK",MUZIK 24/7 ASK-FM CANLI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552928&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MUZIK 24/7 VIRGIN CANLI" group-title="TR ✨  MUZIK",MUZIK 24/7 VIRGIN CANLI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552926&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ADANA KOZA TV" group-title="TR ✨ YEREL",ADANA KOZA TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=481&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="AFYON KANAL 3 HD" group-title="TR ✨ YEREL",AFYON KANAL 3 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=483&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="AKSARAY KANAL 68" group-title="TR ✨ YEREL",AKSARAY KANAL 68
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=485&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ANTALYA KANAL V" group-title="TR ✨ YEREL",ANTALYA KANAL V
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=487&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ANADOLU DERNEK TV" group-title="TR ✨ YEREL",ANADOLU DERNEK TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=488&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="AYDIN TVDEN" group-title="TR ✨ YEREL",AYDIN TVDEN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=490&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BURSA AS TV HD" group-title="TR ✨ YEREL",BURSA AS TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=491&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BUCAK K15" group-title="TR ✨ YEREL",BUCAK K15
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=493&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="CANAKKALE TON TV" group-title="TR ✨ YEREL",CANAKKALE TON TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=494&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KANAL AVRUPA HD" group-title="TR ✨ YEREL",KANAL AVRUPA HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=496&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MAVI KARADENIZ TV" group-title="TR ✨ YEREL",MAVI KARADENIZ TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=497&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DENIZLI DEHA TV" group-title="TR ✨ YEREL",DENIZLI DEHA TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=498&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="DENIZLI DRT TV" group-title="TR ✨ YEREL",DENIZLI DRT TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=499&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ELAZIG KANAL 23" group-title="TR ✨ YEREL",ELAZIG KANAL 23
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=501&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ELAZIG KANAL FIRAT" group-title="TR ✨ YEREL",ELAZIG KANAL FIRAT
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=502&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ELAZIG ZAZA TV" group-title="TR ✨ YEREL",ELAZIG ZAZA TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=503&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ERZURUM KARDELEN TV" group-title="TR ✨ YEREL",ERZURUM KARDELEN TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=504&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ESKISEHIR KANAL 26 HD" group-title="TR ✨ YEREL",ESKISEHIR KANAL 26 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=505&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="GAZIANTEP GRT TV" group-title="TR ✨ YEREL",GAZIANTEP GRT TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=506&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ISTANBUL TEMPO TV HD" group-title="TR ✨ YEREL",ISTANBUL TEMPO TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=507&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KAHRAMANMARAS AKSU TV" group-title="TR ✨ YEREL",KAHRAMANMARAS AKSU TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=508&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KONYA KON TV" group-title="TR ✨ YEREL",KONYA KON TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=509&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KONYA KANAL 42" group-title="TR ✨ YEREL",KONYA KANAL 42
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=510&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KARABUK BRTV" group-title="TR ✨ YEREL",KARABUK BRTV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=511&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KAYSERI KAY TV" group-title="TR ✨ YEREL",KAYSERI KAY TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=512&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KAYSERI OLAY TURK" group-title="TR ✨ YEREL",KAYSERI OLAY TURK
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=513&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KOCAELI TV 41" group-title="TR ✨ YEREL",KOCAELI TV 41
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=514&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="KOCAELI TV" group-title="TR ✨ YEREL",KOCAELI TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=515&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="YILDIZ EN" group-title="TR ✨ YEREL",YILDIZ EN
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=516&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MALATYA ER TV" group-title="TR ✨ YEREL",MALATYA ER TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=517&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MALATYA VUSLAT TV" group-title="TR ✨ YEREL",MALATYA VUSLAT TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=518&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MERSIN KANAL 33" group-title="TR ✨ YEREL",MERSIN KANAL 33
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=519&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ON4 TV" group-title="TR ✨ YEREL",ON4 TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=520&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ORDU ALTAS TV" group-title="TR ✨ YEREL",ORDU ALTAS TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=521&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ORDU TV 52 HD" group-title="TR ✨ YEREL",ORDU TV 52 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=522&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="RIZE CAY TV" group-title="TR ✨ YEREL",RIZE CAY TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=523&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TEK RUMELI TV (KIRKLARELI)" group-title="TR ✨ YEREL",TEK RUMELI TV (KIRKLARELI)
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=524&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SAKARYA TV264 HD" group-title="TR ✨ YEREL",SAKARYA TV264 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=525&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SIVAS KANAL 58" group-title="TR ✨ YEREL",SIVAS KANAL 58
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=526&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SANLIURFA KANAL URFA" group-title="TR ✨ YEREL",SANLIURFA KANAL URFA
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=527&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TV 5" group-title="TR ✨ YEREL",TV 5
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=528&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HRT AKDENIZ TV" group-title="TR ✨ YEREL",HRT AKDENIZ TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=530&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="MC EU TV (AVRUPA)" group-title="TR ✨ YEREL",MC EU TV (AVRUPA)
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=531&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="ZONGULDAK KANAL Z" group-title="TR ✨ YEREL",ZONGULDAK KANAL Z
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=532&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT SPOR HEVC" group-title="TR ✨ SPOR",TRT SPOR HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=673373&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT SPOR FHD" group-title="TR ✨ SPOR",TRT SPOR FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=351&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT SPOR HD" group-title="TR ✨ SPOR",TRT SPOR HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=352&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A SPOR FHD" group-title="TR ✨ SPOR",A SPOR FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=355&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="A SPOR HD" group-title="TR ✨ SPOR",A SPOR HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=356&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT SPOR YILDIZ FHD" group-title="TR ✨ SPOR",TRT SPOR YILDIZ FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=357&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT SPOR YILDIZ HD" group-title="TR ✨ SPOR",TRT SPOR YILDIZ HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=358&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HT SPOR FHD" group-title="TR ✨ SPOR",HT SPOR FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=594415&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="HT SPOR HD" group-title="TR ✨ SPOR",HT SPOR HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=594416&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SIFIR TV" group-title="TR ✨ SPOR",SIFIR TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=858870&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPOR SMART FHD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",SPOR SMART FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684467&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPOR SMART HD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",SPOR SMART HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684468&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPOR SMART 2 FHD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",SPOR SMART 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=369&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPOR SMART 2 HD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",SPOR SMART 2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=370&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR FHD" group-title="TR ✨ SPOR",TIVIBUSPOR FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=372&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR HD" group-title="TR ✨ SPOR",TIVIBUSPOR HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=371&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 1 FHD" group-title="TR ✨ SPOR",TIVIBUSPOR 1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=374&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 1 HD" group-title="TR ✨ SPOR",TIVIBUSPOR 1 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=373&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 2 FHD" group-title="TR ✨ SPOR",TIVIBUSPOR 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=376&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 2 HD" group-title="TR ✨ SPOR",TIVIBUSPOR 2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=375&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBUSPOR 3 FHD" group-title="TR ✨ SPOR",TIVIBUSPOR 3 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=377&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="FB TV HD" group-title="TR ✨ SPOR",FB TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=437662&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="FB TV" group-title="TR ✨ SPOR",FB TV
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=388&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 FHD" group-title="TR ✨ SPOR",EUROSPORT 1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=378&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 1 HD" group-title="TR ✨ SPOR",EUROSPORT 1 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=379&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 FHD" group-title="TR ✨ SPOR",EUROSPORT 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=380&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EUROSPORT 2 HD" group-title="TR ✨ SPOR",EUROSPORT 2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=381&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="EKOL SPORT FHD" group-title="TR ✨ SPOR",EKOL SPORT FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=843892&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPORTS TV FHD" group-title="TR ✨ SPOR",SPORTS TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=382&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="SPORTS TV HD" group-title="TR ✨ SPOR",SPORTS TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=383&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="W-SPORT FHD" group-title="TR ✨ SPOR",W-SPORT FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860780&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NBA TV FHD" group-title="TR ✨ SPOR",NBA TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=390&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="NBA TV HD" group-title="TR ✨ SPOR",NBA TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=391&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TRT 3 SPOR (TBMM) FHD" group-title="TR ✨ SPOR",TRT 3 SPOR (TBMM) FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=392&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="FIGHTBOX FHD" group-title="TR ✨ SPOR",FIGHTBOX FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=393&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TAY TV FHD" group-title="TR ✨ SPOR",TAY TV FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=394&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TJK TV HD" group-title="TR ✨ SPOR",TJK TV HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=395&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT 1 FHD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT 1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684466&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT 1 HD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT 1 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684465&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT 2 FHD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684464&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT 2 HD" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT 2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684463&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 1" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684462&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 2" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684461&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 3" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 3
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684460&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 4" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 4
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684459&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 5" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 5
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684458&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="S SPORT PLUS 6" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",S SPORT PLUS 6
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684457&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684456&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR 1" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR 1
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684455&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR 2" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR 2
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684454&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR 3" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR 3
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684453&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TIVIBU SPOR 4" group-title="TR ✨ S-SPORT⁕TIVIBU⁕SMART SPOR",TIVIBU SPOR 4
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=684452&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 1 | Besiktas v Fenerbahçe" group-title="TR ✨ STADYUM",Stadyum 1 | Besiktas v Fenerbahçe
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860972&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 2 | Kayserispor v Kasimpasa" group-title="TR ✨ STADYUM",Stadyum 2 | Kayserispor v Kasimpasa
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860973&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 3 | Keçiörengücü v Sariyer" group-title="TR ✨ STADYUM",Stadyum 3 | Keçiörengücü v Sariyer
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860975&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 4 | Istanbulspor v Pendikspor" group-title="TR ✨ STADYUM",Stadyum 4 | Istanbulspor v Pendikspor
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860977&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 5 | Manisa FK v Amedspor" group-title="TR ✨ STADYUM",Stadyum 5 | Manisa FK v Amedspor
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860978&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 6 | Boluspor v Bodrumspor" group-title="TR ✨ STADYUM",Stadyum 6 | Boluspor v Bodrumspor
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860979&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 7 | Van BB v Sakaryaspor" group-title="TR ✨ STADYUM",Stadyum 7 | Van BB v Sakaryaspor
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860980&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 8 | West Ham United v Newcastle United" group-title="TR ✨ STADYUM",Stadyum 8 | West Ham United v Newcastle United
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860981&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 9 | Fulham v Wolves" group-title="TR ✨ STADYUM",Stadyum 9 | Fulham v Wolves
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860983&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 10 | Hellas Verona v Inter Milan" group-title="TR ✨ STADYUM",Stadyum 10 | Hellas Verona v Inter Milan
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860984&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 11 | Fiorentina v Lecce" group-title="TR ✨ STADYUM",Stadyum 11 | Fiorentina v Lecce
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860985&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 12 | Torino v Pisa" group-title="TR ✨ STADYUM",Stadyum 12 | Torino v Pisa
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860986&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 13 | Parma v Bologna" group-title="TR ✨ STADYUM",Stadyum 13 | Parma v Bologna
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860987&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 14 | Barcelona v Elche" group-title="TR ✨ STADYUM",Stadyum 14 | Barcelona v Elche
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860988&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 15 |" group-title="TR ✨ STADYUM",Stadyum 15 |
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860989&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 16 |" group-title="TR ✨ STADYUM",Stadyum 16 |
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860990&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 17 |" group-title="TR ✨ STADYUM",Stadyum 17 |
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860991&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 18 |" group-title="TR ✨ STADYUM",Stadyum 18 |
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860992&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 19 |" group-title="TR ✨ STADYUM",Stadyum 19 |
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=860993&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="Stadyum 19 |" group-title="TR ✨ STADYUM",Stadyum 19 |
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=861223&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT FEED 4K MAC SAATI" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT FEED 4K MAC SAATI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=852740&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT FEED HEVC" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT FEED HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=848340&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT FEED FHD" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT FEED FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=848341&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT FEED HD" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT FEED HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=848342&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 1 P+ FHD" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT 1 P+ FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=848344&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 1 P+ HD" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT 1 P+ HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=848345&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 2 P+" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT 2 P+
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=848346&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 3 P+" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT 3 P+
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=848351&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 4 P+" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT 4 P+
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=848352&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORT 5 P+" group-title="TR ✨ BEIN SPORT VIP",BEIN SPORT 5 P+
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=848353&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS HABER HEVC" group-title="TR ✨ BEIN SPORT",BEIN SPORTS HABER HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552147&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS HABER FHD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS HABER FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552146&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS HABER HD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS HABER HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552145&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS FEED MAC VAKTI" group-title="TR ✨ BEIN SPORT",BEIN SPORTS FEED MAC VAKTI
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552144&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 1 RAW" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 1 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552143&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 1 HEVC" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 1 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552142&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 1 FHD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552141&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 1 HD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 1 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552140&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 1 4K Mac Vakti" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 1 4K Mac Vakti
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552138&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 1 MOBILE" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 1 MOBILE
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552139&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 2 HEVC" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 2 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552137&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 2 FHD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552136&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 2 HD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552135&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 3 HEVC" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 3 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552134&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 3 FHD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 3 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552133&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 3 HD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 3 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552132&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 4 HEVC" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 4 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552131&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 4 FHD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 4 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552130&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 4 HD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 4 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552129&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 5 HEVC" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 5 HEVC
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552127&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS 5 FHD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS 5 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552128&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS MAX 1 FHD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS MAX 1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552126&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="BEIN SPORTS MAX 2 FHD" group-title="TR ✨ BEIN SPORT",BEIN SPORTS MAX 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552125&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=660583&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=660584&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 1 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552122&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 1 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 1 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552121&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 2 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552120&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 2 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552119&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 3 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 3 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552118&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 3 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 3 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552117&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 4 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 4 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552116&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 4 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 4 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552115&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 5 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 5 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552114&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 5 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 5 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552113&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 6 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 6 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552112&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TABII SPOR 6 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TABII SPOR 6 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552111&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN TV  FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN TV  FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552110&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN TV  HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN TV  HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552109&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 1 RAW" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 1 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552108&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 1 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 1 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552107&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 1 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 1 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552106&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 1 SD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 1 SD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552105&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 2 RAW" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 2 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552104&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 2 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 2 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552103&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 2 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 2 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552091&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 3 RAW" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 3 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552102&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 3 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 3 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552101&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 3 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 3 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552090&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 4 RAW" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 4 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552100&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 4 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 4 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552099&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 4 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 4 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552089&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 5 RAW" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 5 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552098&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 5 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 5 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552097&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 5 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 5 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552088&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 6 RAW" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 6 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552096&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 6 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 6 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552095&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 6 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 6 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552087&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR  7 RAW" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR  7 RAW
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552094&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 7 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 7 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552093&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 7 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 7 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552086&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 8 FHD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 8 FHD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552092&extension=ts
+#EXTINF:-1 tvg-id="" tvg-name="TR | EXXEN SPOR 8 HD" group-title="TR ✨ TABII ⁕ EXXEN SPOR",TR | EXXEN SPOR 8 HD
+http://firstclass007.com:8080/play/live.php?mac=A0%3ABB%3A3E%3A03%3AAC%3AD6&stream=552085&extension=ts
